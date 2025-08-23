@@ -1,0 +1,6 @@
+mkdir KL-01_declaration_2025-08-23 && cd $_
+unzip ../KL-01_declaration_2025-08-23.zip
+git init && git add . && git commit -m "KL–01 declaration 2025-08-23"
+git branch -M main
+git remote add origin <ton_repo_vierge>
+git push -u origin main
